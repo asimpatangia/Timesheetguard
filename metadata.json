@@ -1,0 +1,9 @@
+{
+  "name": "TowerGuard Pro",
+  "description": "A high-security attendance and incident reporting application for mobile tower security personnel, featuring real-time geofencing, auto check-out, and AI-powered voice reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
